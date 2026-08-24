@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HIGHERIMMACULATE EDUCATION CONSULT | Ikorodu, Lagos</title>
+
+<meta name="description" content="HIGHERIMMACULATE EDUCATION CONSULT provides examination registration, admission processing, Post-UTME, online applications and educational guidance in Ikorodu, Lagos.">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --primary:#063b78;
+    --primary-dark:#032956;
+    --secondary:#0d6efd;
+    --accent:#f6b51b;
+    --light:#f4f8fc;
+    --dark:#10233f;
+    --text:#566577;
+    --white:#fff;
+    --success:#159957;
+    --shadow:0 12px 35px rgba(7,43,82,.10);
+    --shadow-hover:0 20px 45px rgba(7,43,82,.17);
+}
+
+html{
+    scroll-padding-top:80px;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    line-height:1.7;
+    color:var(--text);
+    background:#fff;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+.container{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 24px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:8px;
+    font-weight:700;
+    font-size:.95rem;
+    letter-spacing:.3px;
+    transition:.25s ease;
+    cursor:pointer;
+    border:none;
+}
+
+.btn-primary{
+    background:var(--accent);
+    color:var(--dark);
+}
+.btn-primary:hover{
+    background:#e5a70f;
+    transform:translateY(-2px);
+    box-shadow:var(--shadow-hover);
+}
+
+.btn-outline{
+    background:transparent;
+    color:var(--white);
+    border:2px solid var(--white);
+}
+.btn-outline:hover{
+    background:var(--white);
+    color:var(--primary);
+}
+
+.section{
+    padding:80px 0;
+}
+
+.section-tag{
+    display:inline-block;
+    background:rgba(13,110,253,.1);
+    color:var(--secondary);
+    font-weight:700;
+    font-size:.8rem;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    padding:6px 16px;
+    border-radius:30px;
+    margin-bottom:16px;
+}
+
+.section-title{
+    font-size:2.1rem;
+    color:var(--dark);
+    margin-bottom:14px;
+}
+
+.section-sub{
+    max-width:620px;
+    margin:0 auto 50px;
+    text-align:center;
+    color:var(--text);
+}
+
+.text-center{ text-align:center; }
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:rgba(6,59,120,.97);
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:999;
+    box-shadow:0 4px 20px rgba(0,0,0,.08);
+}
+
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:16px 24px;
+}
+
+.logo{
+    color:var(--white);
+    font-size:1.25rem;
+    font-weight:800;
+    letter-spacing:.5px;
+}
+.logo span{
+    color:var(--accent);
+}
+
+.nav-links{
+    display:flex;
+    gap:32px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:var(--white);
+    font-weight:600;
+    font-size:.95rem;
+    transition:.2s;
+}
+.nav-links a:hover{
+    color:var(--accent);
+}
+
+.nav-cta{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.menu-toggle{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    cursor:pointer;
+    background:none;
+    border:none;
+}
+.menu-toggle span{
+    width:26px;
+    height:3px;
+    background:var(--white);
+    border-radius:2px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);
+    padding:170px 0 100px;
+    color:var(--white);
+}
+
+.hero-inner{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:50px;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:2.6rem;
+    line-height:1.25;
+    margin-bottom:18px;
+}
+.hero h1 span{
+    color:var(--accent);
+}
+
+.hero p{
+    color:#d7e3f4;
+    max-width:520px;
+    margin-bottom:30px;
+    font-size:1.05rem;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+}
+
+.hero-card{
+    background:var(--white);
+    border-radius:16px;
+    padding:34px;
+    box-shadow:var(--shadow-hover);
+}
+
+.hero-card h3{
+    color:var(--dark);
+    margin-bottom:6px;
+}
+
+.hero-card p{
+    color:var(--text);
+    font-size:.92rem;
+    margin-bottom:20px;
+}
+
+.stat-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin-top:60px;
+    padding-top:40px;
+    border-top:1px solid rgba(255,255,255,.15);
+}
+
+.stat-grid div{
+    text-align:center;
+}
+
+.stat-grid strong{
+    display:block;
+    font-size:1.8rem;
+    color:var(--accent);
+}
+
+.stat-grid span{
+    font-size:.85rem;
+    color:#c9d8ec;
+}
+
+/* =========================
+   SERVICES
+========================= */
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:26px;
+}
+
+.service-card{
+    background:var(--light);
+    border-radius:14px;
+    padding:34px 28px;
+    box-shadow:var(--shadow);
+    transition:.25s ease;
+    border:1px solid transparent;
+}
+.service-card:hover{
+    transform:translateY(-6px);
+    box-shadow:var(--shadow-hover);
+    border-color:rgba(13,110,253,.15);
+}
+
+.service-icon{
+    width:56px;
+    height:56px;
+    border-radius:12px;
+    background:var(--primary);
+    color:var(--white);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.4rem;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.service-card h3{
+    color:var(--dark);
+    margin-bottom:10px;
+    font-size:1.15rem;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about{
+    background:var(--light);
+}
+
+.about-inner{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about-img{
+    background:var(--primary);
+    border-radius:16px;
+    height:380px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--white);
+    font-weight:700;
+    font-size:1.1rem;
+    box-shadow:var(--shadow-hover);
+}
+
+.about-list{
+    list-style:none;
+    margin-top:24px;
+}
+
+.about-list li{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    margin-bottom:14px;
+}
+
+.about-list li::before{
+    content:"✔";
+    color:var(--success);
+    font-weight:800;
+    margin-top:2px;
+}
+
+/* =========================
+   PROCESS
+========================= */
+
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
+}
+
+.process-step{
+    text-align:center;
+    padding:0 10px;
+}
+
+.process-num{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:var(--accent);
+    color:var(--dark);
+    font-weight:800;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 16px;
+    font-size:1.1rem;
+}
+
+.process-step h4{
+    color:var(--dark);
+    margin-bottom:8px;
+}
+
+/* =========================
+   TESTIMONIALS
+========================= */
+
+.testimonials{
+    background:var(--primary);
+    color:var(--white);
+}
+
+.testimonials .section-title,
+.testimonials .section-tag{
+    color:var(--white);
+}
+.testimonials .section-tag{
+    background:rgba(255,255,255,.12);
+    color:var(--accent);
+}
+
+.testi-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+}
+
+.testi-card{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:14px;
+    padding:28px;
+}
+
+.testi-card p{
+    color:#dbe6f5;
+    margin-bottom:18px;
+    font-size:.95rem;
+}
+
+.testi-author{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.testi-avatar{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:var(--accent);
+    color:var(--dark);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:800;
+}
+
+.testi-author strong{
+    display:block;
+    font-size:.92rem;
+    color:var(--white);
+}
+.testi-author span{
+    font-size:.8rem;
+    color:#b9cbe4;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-inner{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.contact-info-list{
+    list-style:none;
+    margin-top:24px;
+}
+
+.contact-info-list li{
+    display:flex;
+    gap:14px;
+    margin-bottom:20px;
+}
+
+.contact-icon{
+    width:44px;
+    height:44px;
+    border-radius:10px;
+    background:var(--primary);
+    color:var(--white);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+    font-weight:800;
+}
+
+.contact-info-list strong{
+    display:block;
+    color:var(--dark);
+    font-size:.95rem;
+}
+.contact-info-list span{
+    font-size:.88rem;
+}
+
+.contact-form{
+    background:var(--light);
+    border-radius:16px;
+    padding:34px;
+    box-shadow:var(--shadow);
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group label{
+    display:block;
+    font-size:.85rem;
+    font-weight:700;
+    color:var(--dark);
+    margin-bottom:6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid #d8e1ec;
+    border-radius:8px;
+    font-family:inherit;
+    font-size:.92rem;
+    background:var(--white);
+}
+
+.form-group textarea{
+    resize:vertical;
+    min-height:110px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:var(--dark);
+    color:#b7c4d6;
+    padding:60px 0 24px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr 1.2fr;
+    gap:40px;
+    padding-bottom:40px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.footer-grid h4{
+    color:var(--white);
+    margin-bottom:18px;
+    font-size:1rem;
+}
+
+.footer-grid ul{
+    list-style:none;
+}
+
+.footer-grid li{
+    margin-bottom:10px;
+    font-size:.9rem;
+}
+
+.footer-grid a:hover{
+    color:var(--accent);
+}
+
+.footer-logo{
+    color:var(--white);
+    font-size:1.2rem;
+    font-weight:800;
+    margin-bottom:14px;
+}
+.footer-logo span{
+    color:var(--accent);
+}
+
+.footer-bottom{
+    text-align:center;
+    padding-top:24px;
+    font-size:.85rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width:960px){
+    .hero-inner,
+    .about-inner,
+    .contact-inner{
+        grid-template-columns:1fr;
+    }
+    .services-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+    .process-grid{
+        grid-template-columns:repeat(2,1fr);
+        row-gap:36px;
+    }
+    .testi-grid{
+        grid-template-columns:1fr;
+    }
+    .footer-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media (max-width:760px){
+    .nav-links,
+    .nav-cta .btn-outline{
+        display:none;
+    }
+    .menu-toggle{
+        display:flex;
+    }
+    .hero{
+        padding:150px 0 70px;
+    }
+    .hero h1{
+        font-size:2rem;
+    }
+    .stat-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+    .process-grid{
+        grid-template-columns:1fr;
+    }
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar container">
+        <a href="#" class="logo">HIGHER<span>IMMACULATE</span></a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#process">How It Works</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+            <a href="#contact" class="btn btn-outline">Get Started</a>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container hero-inner">
+        <div>
+            <h1>Your Trusted Partner for <span>Examinations &amp; Admissions</span> in Ikorodu, Lagos</h1>
+            <p>HigherImmaculate Education Consult helps students and parents navigate examination registration, Post-UTME, and admission processing with clarity, speed, and zero stress.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+                <a href="#services" class="btn btn-outline">Our Services</a>
+            </div>
+            <div class="stat-grid">
+                <div><strong>1,000+</strong><span>Students Assisted</span></div>
+                <div><strong>10+</strong><span>Years of Experience</span></div>
+                <div><strong>98%</strong><span>Registration Success</span></div>
+            </div>
+        </div>
+        <div class="hero-card">
+            <h3>Free Eligibility Check</h3>
+            <p>Not sure which exam or admission route fits you? Speak with our consultants today.</p>
+            <a href="#contact" class="btn btn-primary" style="width:100%;text-align:center;">Talk to a Consultant</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <div class="container">
+        <div class="text-center">
+            <span class="section-tag">What We Offer</span>
+            <h2 class="section-title">Our Core Services</h2>
+        </div>
+        <p class="section-sub">From exam registration to admission processing, we handle the paperwork so you can focus on preparing.</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">E</div>
+                <h3>Examination Registration</h3>
+                <p>WAEC, NECO, JAMB/UTME, GCE and NABTEB registration handled accurately and on time.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">P</div>
+                <h3>Post-UTME Support</h3>
+                <p>Guidance through school selection, Post-UTME registration, and screening requirements.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">A</div>
+                <h3>Admission Processing</h3>
+                <p>End-to-end support for tertiary institution admissions, including document verification.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">O</div>
+                <h3>Online Applications</h3>
+                <p>Assistance with online forms for schools, scholarships, and government portals.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">G</div>
+                <h3>Educational Guidance</h3>
+                <p>Personalized advice on course selection, career paths, and institution choices.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">R</div>
+                <h3>Result Checking &amp; Correction</h3>
+                <p>Help with checking results and correcting errors on names, subjects, or bio-data.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section about" id="about">
+    <div class="container about-inner">
+        <div class="about-img">HigherImmaculate Education Consult</div>
+        <div>
+            <span class="section-tag">About Us</span>
+            <h2 class="section-title">Committed to Every Student's Success</h2>
+            <p>Based in Ikorodu, Lagos, HigherImmaculate Education Consult was founded to simplify the often confusing process of examination registration and admission into Nigerian tertiary institutions.</p>
+            <ul class="about-list">
+                <li>Experienced and reliable consultants</li>
+                <li>Accurate and timely registration processing</li>
+                <li>Transparent pricing with no hidden charges</li>
+                <li>Personalized guidance for every student</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="process">
+    <div class="container">
+        <div class="text-center">
+            <span class="section-tag">Simple Process</span>
+            <h2 class="section-title">How It Works</h2>
+        </div>
+        <p class="section-sub">Getting started with HigherImmaculate Education Consult takes just a few simple steps.</p>
+        <div class="process-grid">
+            <div class="process-step">
+                <div class="process-num">1</div>
+                <h4>Consultation</h4>
+                <p>Visit or contact us to discuss your examination or admission needs.</p>
+            </div>
+            <div class="process-step">
+                <div class="process-num">2</div>
+                <h4>Documentation</h4>
+                <p>Provide the required documents and information for processing.</p>
+            </div>
+            <div class="process-step">
+                <div class="process-num">3</div>
+                <h4>Registration</h4>
+                <p>We process your registration or application accurately and promptly.</p>
+            </div>
+            <div class="process-step">
+                <div class="process-num">4</div>
+                <h4>Confirmation</h4>
+                <p>Receive confirmation and ongoing support until the process is complete.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section testimonials" id="testimonials">
+    <div class="container">
+        <div class="text-center">
+            <span class="section-tag">Testimonials</span>
+            <h2 class="section-title">What Our Clients Say</h2>
+        </div>
+        <div class="testi-grid">
+            <div class="testi-card">
+                <p>"They handled my daughter's JAMB and Post-UTME registration without any stress. Very professional."</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">A</div>
+                    <div><strong>Mrs. Adebayo</strong><span>Parent, Ikorodu</span></div>
+                </div>
+            </div>
+            <div class="testi-card">
+                <p>"I was confused about my admission process but HigherImmaculate guided me step by step until I got in."</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">T</div>
+                    <div><strong>Tunde O.</strong><span>Student</span></div>
+                </div>
+            </div>
+            <div class="testi-card">
+                <p>"Fast, reliable, and honest. My WAEC registration was done correctly and on time."</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">F</div>
+                    <div><strong>Funmilayo K.</strong><span>Student</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <div class="container contact-inner">
+        <div>
+            <span class="section-tag">Get In Touch</span>
+            <h2 class="section-title">Contact HigherImmaculate Education Consult</h2>
+            <p>Visit our office in Ikorodu, Lagos, or reach out through any of the channels below. We're happy to answer your questions.</p>
+            <ul class="contact-info-list">
+                <li>
+                    <div class="contact-icon">L</div>
+                    <div><strong>Location</strong><span>Ikorodu, Lagos State, Nigeria</span></div>
+                </li>
+                <li>
+                    <div class="contact-icon">P</div>
+                    <div><strong>Phone</strong><span>Add your phone number here</span></div>
+                </li>
+                <li>
+                    <div class="contact-icon">M</div>
+                    <div><strong>Email</strong><span>Add your email address here</span></div>
+                </li>
+                <li>
+                    <div class="contact-icon">H</div>
+                    <div><strong>Office Hours</strong><span>Monday - Saturday, 9:00 AM - 6:00 PM</span></div>
+                </li>
+            </ul>
+        </div>
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+            </div>
+            <div class="form-group">
+                <label for="service">Service Needed</label>
+                <select id="service">
+                    <option>Examination Registration</option>
+                    <option>Post-UTME Support</option>
+                    <option>Admission Processing</option>
+                    <option>Online Applications</option>
+                    <option>Educational Guidance</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Tell us how we can help you"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">HIGHER<span>IMMACULATE</span></div>
+                <p>Examination registration, admission processing and educational guidance in Ikorodu, Lagos.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#process">How It Works</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Examination Registration</a></li>
+                    <li><a href="#services">Post-UTME Support</a></li>
+                    <li><a href="#services">Admission Processing</a></li>
+                    <li><a href="#services">Online Applications</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Ikorodu, Lagos State, Nigeria</li>
+                    <li>Add your phone number</li>
+                    <li>Add your email address</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 HigherImmaculate Education Consult. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelector('.menu-toggle').addEventListener('click', function(){
+    document.querySelector('.nav-links').classList.toggle('open');
+});
+</script>
+
+</body>
+</html>
